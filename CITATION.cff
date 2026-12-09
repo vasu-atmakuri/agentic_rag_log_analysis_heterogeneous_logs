@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, benchmark or run records, please cite the paper below."
+title: "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs: code, frozen benchmark and run records"
+type: software
+authors:
+  - family-names: Atmakuri
+    given-names: Vasu
+    affiliation: "Independent Researcher, Dallas, TX, USA"
+    orcid: "https://orcid.org/0009-0007-5955-2466"
+    email: athmakurivasu@gmail.com
+repository-code: "https://github.com/vasu-atmakuri/agentic_rag_log_analysis_heterogeneous_logs"
+date-released: "2026-12-08"
+keywords:
+  - system log analysis
+  - log question answering
+  - retrieval-augmented generation
+  - tool-using LLM agents
+  - local large language models
+preferred-citation:
+  type: conference-paper
+  title: "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs"
+  authors:
+    - family-names: Atmakuri
+      given-names: Vasu
+      affiliation: "Independent Researcher, Dallas, TX, USA"
+      orcid: "https://orcid.org/0009-0007-5955-2466"
+  collection-title: "Proceedings of the 5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027)"
+  conference:
+    name: "5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027)"
+    date-start: "2027-02-01"
+    date-end: "2027-02-03"
+  publisher:
+    name: IEEE
+  year: 2027
+  notes: "Paper ID ICAAIC-125. Accepted; DOI to be added after publication."

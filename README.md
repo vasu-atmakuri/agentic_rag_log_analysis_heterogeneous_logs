@@ -16,7 +16,8 @@ Every experiment ran sequentially on one laptop (Apple M5 Pro, 48 GB) with Ollam
   RAG, a tool-using agent, a robust-tool agent, a code-writing agent and a single-shot query baseline.
 - **Models:** Llama 3.2 3B, Qwen3-4B-Instruct-2507, Llama 3.1 8B, Mistral Small 3.2 24B, Qwen3-30B-A3B-Instruct-2507
   (Q4_K_M, Ollama 0.40.13, temperature 0, seed 42). Model digests are in each `run_environment.json`.
-- **Runs:** 53,210 on the template benchmark, 2,500 on the practitioner questions and 2,940 on RCAEval; see
+- **Runs:** 59,801 on the template benchmark (the count reported in the paper), 2,500 on the practitioner questions
+  and 2,940 on RCAEval, 65,241 in total; see
   `RUN_RECORDS_MANIFEST.md` and `run_records_manifest.csv` (per-file counts and SHA-256 hashes).
 - **Study design and deviations:** `study_design_extended_journal.md`. Every change made after the first test run,
   and every experiment added during review, is listed there with its date and effect. Configurations of added
@@ -76,3 +77,9 @@ python scripts/build_run_records_manifest.py
 
 V. Atmakuri, "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs,"
 in Proc. 5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027), 2027.
+
+## Citation
+
+Citation metadata is in `CITATION.cff`; GitHub shows it under "Cite this repository". Please cite:
+
+V. Atmakuri, "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs," in *Proc. 5th Int. Conf. on Applied Artificial Intelligence and Computing (ICAAIC 2027)*, IEEE, 2027.
