@@ -75,11 +75,6 @@ python scripts/build_run_records_manifest.py
 
 ## Citation
 
-V. Atmakuri, "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs,"
-in Proc. 5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027), 2027.
-
-## Citation
-
 Citation metadata is in `CITATION.cff`; GitHub shows it under "Cite this repository". Please cite:
 
 V. Atmakuri, "Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs," in *Proc. 5th Int. Conf. on Applied Artificial Intelligence and Computing (ICAAIC 2027)*, IEEE, 2027.
